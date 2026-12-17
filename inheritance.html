@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Class Inheritance</title>
+</head>
+
+<body>
+
+    <h1>Animal Inheritance Example</h1>
+
+    <p id="output"></p>
+
+    <script>
+
+        class Animal {
+
+            eat() {
+                return "Animal is eating";
+            }
+
+        }
+
+        class Dog extends Animal {
+
+            bark() {
+                return "Dog is barking";
+            }
+
+        }
+
+        let myDog = new Dog();
+
+        document.getElementById("output").innerHTML =
+            myDog.eat() + "<br>" + myDog.bark();
+
+    </script>
+
+</body>
+
+</html>
